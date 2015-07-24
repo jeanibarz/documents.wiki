@@ -1,5 +1,3 @@
-# Définition des règles générales
-
 ## Format des fichiers de documentation
 
 La documentation générale doit être rédigée en Français et intégrée à github par l'intermédiaire du wiki au format d'édition "markdown" (le plus simple pour utilisation avec github).
