@@ -6,8 +6,8 @@ La documentation générale doit être rédigée en Français et intégrée à g
 
 ## Format des lignes de commande
 
-Les arguments optionnels entre crochets : [ optionnel ]  
-Les parties à remplacer entre chevrons : < a changer >
+Les arguments optionnels entre crochets : \[optionnel\]  
+Les parties à remplacer entre chevrons : \<a changer\>
 
 Exemple :
 
